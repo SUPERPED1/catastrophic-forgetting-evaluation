@@ -31,7 +31,8 @@ The ever-evolving nature of malware poses a significant challenge to traditional
 ├── README.md
 └── requirements.txt
 ```
-*** With the limit of file size we upload the datasets and model at https://drive.google.com/drive/folders/1VEYUcpSAHM_wTjDszcKznJSUb2hlCQOX?usp=drive_link ***
+Due to file size limitations, the datasets and trained models are hosted on Google Drive: [**Download here**](https://drive.google.com/drive/folders/1VEYUcpSAHM_wTjDszcKznJSUb2hlCQOX?usp=drive_link)
+
 ## Getting Started
 
 ### 1. Clone the Repository
