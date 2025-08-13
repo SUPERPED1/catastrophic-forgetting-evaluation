@@ -16,7 +16,10 @@ The ever-evolving nature of malware poses a significant challenge to traditional
 │   ├── LMD-EoHT.csv
 │   └── normal.csv
 ├── models/
-├── results/
+│   ├── V1_CNN_Only.keras
+│   ├── V2_Parallel_BiLSTM_Attention.keras
+│   ├── V3_Single_BiLSTM_Attention.keras
+│   └── V4_Parallel_BiLSTM_No_Attention.keras
 ├── src/
 │   ├── data_preprocessing.py
 │   ├── models.py
@@ -28,7 +31,7 @@ The ever-evolving nature of malware poses a significant challenge to traditional
 ├── README.md
 └── requirements.txt
 ```
-
+*** With the limit of file size we upload the datasets and model at https://drive.google.com/drive/folders/1VEYUcpSAHM_wTjDszcKznJSUb2hlCQOX?usp=drive_link ***
 ## Getting Started
 
 ### 1. Clone the Repository
